@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+# assignment text from the course, not ours to publish
+IMDB.pdf

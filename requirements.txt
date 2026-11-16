@@ -1,0 +1,9 @@
+torch
+datasets
+numpy
+pandas
+matplotlib
+scikit-learn
+umap-learn
+threadpoolctl
+jupyter
